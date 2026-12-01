@@ -25,4 +25,4 @@ docker run \
     --volume "${PWD}/bin/run-tests.sh:/opt/representer/bin/run-tests.sh" \
     --workdir /opt/representer \
     --entrypoint /opt/representer/bin/run-tests.sh \
-    exercism/replace-this-with-the-track-slug-representer
+    exercism/replace-this-with-the-track-slug-representer "$@"
